@@ -1,0 +1,22 @@
+export function HumanIcon({ size = 18 }) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={size}
+      height={size}
+      viewBox="0 0 16 16"
+    >
+      <path d="M0 0h16v16H0z" fill="none" />
+      <g
+        fill="none"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="1.5"
+      >
+        <circle cx="8" cy="6" r="3.25" />
+        <path d="m2.75 14.25c0-2.5 2-5 5.25-5s5.25 2.5 5.25 5" />
+      </g>
+    </svg>
+  );
+}

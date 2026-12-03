@@ -1,0 +1,34 @@
+.default {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 10px;
+  border-radius: 12px;
+  background: var(--color-portal);
+  border: 1px solid var(--color-steel);
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 32px;
+  color: var(--color-moss);
+  border-color: var(--color-portal);
+}
+
+.icon {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-slate);
+  border: 1px solid var(--color-steel);
+  color: var(--color-frost);
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}

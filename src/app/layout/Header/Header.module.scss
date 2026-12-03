@@ -1,0 +1,27 @@
+.header {
+  height: 72px;
+  border-bottom: 1px solid var(--color-steel);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--color-space);
+}
+
+.headerContainer {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  height: 72px;
+}
+
+@media screen and (max-width: 599px) {
+  .headerContainer {
+    max-width: 599px;
+  }
+}
+
+@media screen and (min-width: 600px) and (max-width: 899px) {
+  .headerContainer {
+    max-width: 899px;
+  }
+}

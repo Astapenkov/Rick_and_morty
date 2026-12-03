@@ -1,0 +1,28 @@
+.nothing {
+  max-width: 1440px;
+  text-align: center;
+  padding: 80px 24px;
+  margin: auto;
+}
+
+.portal {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+  margin: 0 auto 24px;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 600;
+}
+.text {
+  margin: 0 auto;
+  max-width: 44ch;
+  color: var(--color-fog);
+}
+a {
+  color: var(--color-moss);
+}

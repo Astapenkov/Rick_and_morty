@@ -1,0 +1,36 @@
+.header_Nav {
+  margin-left: auto;
+  display: flex;
+  align-items: stretch;
+  gap: 28px;
+
+  @media screen and (max-width: 599px) {
+    margin: 0;
+  }
+}
+
+.headerLink {
+  position: relative;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--color-fog);
+}
+
+.active {
+  color: var(--color-frost);
+}
+
+.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--color-portal);
+}
+
+span {
+  margin-left: 10px;
+}

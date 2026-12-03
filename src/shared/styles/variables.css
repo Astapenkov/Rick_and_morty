@@ -1,0 +1,35 @@
+:root {
+  --color-space: #10171f;
+  --color-graphite: #182028;
+  --color-slate: #1f2a34;
+  --color-steel: #2a3742;
+  --color-fog: #93a3b0;
+  --color-frost: #ecf1f4;
+
+  --color-portal: #8fc33f;
+  --color-amber: #ffc93c;
+  --color-coral: #ff6b6b;
+  --color-moss: #0f1a05;
+
+  --color-flamingo: #f19cbb;
+  --color-aqua: #7affee;
+  --color-ash: #a0a0a0;
+}
+
+/* 
+
+--bg	--color-space	Фон страницы
+--surface	--color-graphite	Карточка персонажа
+--surface-alt	--color-slate	Поле поиска, кнопки, чипы, скелетоны
+--border	--color-steel	Линия под шапкой, границы полей и кнопок
+--text	--color-frost	Имена, заголовки, значения фактов
+--text-muted	--color-fog	Вид, происхождение, счётчики, подписи
+--accent	--color-portal	Активный пункт меню, текущая страница, главная кнопка
+--text-on-accent	--color-moss	Текст поверх акцентной заливки
+--like	--color-amber	Сердечко, когда персонаж в избранном
+--danger	--color-coral	Ошибка загрузки, статус Dead
+--gender-female	--color-flamingo	Обводка карточки, 2 px
+--gender-male	--color-aqua	Обводка карточки, 2 px
+--gender-neutral	--color-ash	Обводка карточки для Genderless и unknown
+
+*/

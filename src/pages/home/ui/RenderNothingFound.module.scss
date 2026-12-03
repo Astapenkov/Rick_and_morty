@@ -1,0 +1,9 @@
+.errorButton {
+  background-color: var(--color-steel);
+  border-color: var(--color-steel);
+  color: var(--color-frost);
+
+  &:hover {
+    border-color: var(--color-frost);
+  }
+}
